@@ -1,0 +1,6 @@
+{
+  "name": "autogrouprolebot",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Auto-assigns Member role to new Roblox group members via Open Cloud"
+}
